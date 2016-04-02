@@ -9,7 +9,8 @@ Here's the simplest usage of the API to make a GET request, just include the scr
             angular.module('ngTestRestify',['ngRestify'])
             .controller('TestController', function cont (Restify) {
                 var vm = this;
-                Restify.Get('https://api.github.com/users/iainplimmer/repos').then(function success (response){
+                Restify.Get('https://api.github.com/users/iainplimmer/repos')
+                .then(function success (response){
                     vm.repositories = response;
                 });
             });         
