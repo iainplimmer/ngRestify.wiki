@@ -1,5 +1,12 @@
 Welcome to the ngRestify wiki!
 
+## Add the script tag 
+
+You can either download the script tag from GITHUB or just link to the GITRAW version. No other dependencies are required.
+
+    <script src='https://ajax.googleapis.com/ajax/libs/angularjs/1.5.0/angular.min.js'></script>
+    <script src="https://rawgit.com/iainplimmer/ngRestify/master/ngRestify.js"></script>
+
 ## Including the dependency in your project:
 
 Inject the dependency into your app using it's name (don't forget to inject it into your controller, service or factory though) ;)
