@@ -1,3 +1,5 @@
+Here's the simplest usage of the API to make a GET request, just include the script, make a reference to the module and off you go. No mess, one function call, then resolve the promise how YOU want to.
+
     <html>
     <head>
         <title>ngRestify Test Application!</title>
